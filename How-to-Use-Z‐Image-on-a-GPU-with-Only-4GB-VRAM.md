@@ -52,7 +52,7 @@ You may use:
 | `--vae-conv-direct` | Reduces VRAM usage during VAE decoding                       |
 | `--vae-tiling`      | Applies tiled VAE processing → much lower memory consumption |
 
-More configuration details are available in the **official documentation** linked on the model pages.
+More command-line parameters can be found at [https://github.com/leejet/stable-diffusion.cpp/tree/master/examples/cli](https://github.com/leejet/stable-diffusion.cpp/tree/master/examples/cli).
 
 ---
 
