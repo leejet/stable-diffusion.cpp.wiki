@@ -51,6 +51,7 @@ You may use:
 | ------------------- | ------------------------------------------------------------ |
 | `--vae-conv-direct` | Reduces VRAM usage during VAE decoding                       |
 | `--vae-tiling`      | Applies tiled VAE processing → much lower memory consumption |
+| `--clip-on-cpu`     | Allows you to run Qwen-3 4B on the CPU, enabling you to work with models of higher precision |
 
 More command-line parameters can be found at [https://github.com/leejet/stable-diffusion.cpp/tree/master/examples/cli](https://github.com/leejet/stable-diffusion.cpp/tree/master/examples/cli).
 
