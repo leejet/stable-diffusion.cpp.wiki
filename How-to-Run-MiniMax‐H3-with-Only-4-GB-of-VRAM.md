@@ -11,16 +11,16 @@ Choose either option below.
 
 ## Download the weights
 
-Start with the **pruned FL2VA INT8 ConvRot** checkpoint for faster inference. The four files below take about **52 GB of disk space**. [INT8 ConvRot support](https://github.com/leejet/stable-diffusion.cpp/blob/master/docs/guides/int8_convrot.md#backend-support)
+Start with the **pruned FL2VA INT8 ConvRot** checkpoint and the **Q4_K_M GGUF text encoder**. The four files below take about **43 GB of disk space**. [INT8 ConvRot support](https://github.com/leejet/stable-diffusion.cpp/blob/master/docs/guides/int8_convrot.md#backend-support)
 
 | Component | File | Folder |
 | --- | --- | --- |
 | Diffusion model | [minimax_h3_fl2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors) | `models/diffusion_models/` |
-| Text encoder | [qwen3vl_32b_minimax_h3_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors) | `models/text_encoders/` |
+| Text encoder | [qwen3vl_32b_minimax_h3-Q4_K_M.gguf](https://huggingface.co/leejet/MiniMax-H3-GGUF/blob/main/qwen3vl_32b_minimax_h3-Q4_K_M.gguf) | `models/text_encoders/` |
 | Video VAE | [minimax_h3_video_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_video_vae_int8_convrot.safetensors) | `models/vae/` |
 | Audio VAE | [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_audio_vae_fp32.safetensors) | `models/vae/` |
 
-If disk space is tight, try the pruned FL2VA Q4_K_M GGUF checkpoint. [MiniMax-H3 GGUF downloads](https://huggingface.co/leejet/MiniMax-H3-GGUF/tree/main)
+To save more disk space, use the pruned FL2VA Q4_K_M GGUF as the diffusion model. [MiniMax-H3 GGUF downloads](https://huggingface.co/leejet/MiniMax-H3-GGUF/tree/main)
 
 ## Run in the Web UI
 
@@ -47,7 +47,7 @@ sh ./start-server.sh
 ```sh
 sd-cli -M vid_gen \
   --diffusion-model models/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors \
-  --llm models/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors \
+  --llm models/text_encoders/qwen3vl_32b_minimax_h3-Q4_K_M.gguf \
   --vae models/vae/minimax_h3_video_vae_int8_convrot.safetensors \
   --audio-vae models/vae/minimax_h3_audio_vae_fp32.safetensors \
   --sampling-method euler --cfg-scale 1 \
