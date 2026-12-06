@@ -11,7 +11,7 @@ Choose either option below.
 
 ## Download the weights
 
-Start with the **pruned FL2VA INT8 ConvRot** checkpoint and the **Q4_K_M GGUF text encoder**. The four files below take about **43 GB of disk space**. [INT8 ConvRot support](https://github.com/leejet/stable-diffusion.cpp/blob/master/docs/guides/int8_convrot.md#backend-support)
+Start with the **pruned FL2VA INT8 ConvRot** checkpoint for faster inference. The four files below take about **43 GB of disk space**. [INT8 ConvRot support](https://github.com/leejet/stable-diffusion.cpp/blob/master/docs/guides/int8_convrot.md#backend-support)
 
 | Component | File | Folder |
 | --- | --- | --- |
