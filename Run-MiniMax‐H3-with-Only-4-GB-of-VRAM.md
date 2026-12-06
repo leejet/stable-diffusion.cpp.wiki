@@ -1,4 +1,4 @@
-# How to Run MiniMax-H3 with Only 4 GB of VRAM
+# Run MiniMax-H3 with Only 4 GB of VRAM
 
 With automatic memory management, `stable-diffusion.cpp` can run MiniMax-H3 on a 4 GB GPU. The examples below use **864 × 480 and 124 frames with audio**, which gives you about five seconds at 24 fps. Higher resolutions and longer clips are also possible, depending on your GPU and settings. Use a recent CUDA, HIP, or Vulkan build for your GPU.
 
